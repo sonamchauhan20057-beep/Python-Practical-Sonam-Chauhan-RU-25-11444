@@ -1,0 +1,8 @@
+GITHUB SUBMISSION CHECKLIST
+1. The ERP/Roll Number RU-25-11444 is already filled in README.md and all Python file headers.
+2. Run the 10 selected Python programs. Unit 5 Q5.3 is also included as an additional completed practical.
+3. For Unit 4 and Unit 5, keep generated .txt, .csv and .png files inside the same unit folder.
+4. Create a public GitHub repository named Python-Practical-Sonam-Chauhan-RU-25-11444.
+5. Upload the contents of this folder (README.md, requirements.txt and Unit_1 to Unit_5).
+6. Submit the repository URL through the Google Form when your teacher shares it.
+7. Deadline mentioned in the notice: 20 December 2026.
