@@ -1,9 +1,6 @@
 
 <div align="center">
 
-<img src="<img width="252" height="256" alt="image" src="https://github.com/user-attachments/assets/b81bf17b-a52a-4d6d-8dbf-962921b22577" />
-" alt="Rungta International Skills University Logo" width="200">
-
 # 🐍 PYTHON PROGRAMMING PRACTICALS
 
 ### ✨ Practical Assignment Repository | Academic Year 2026–2027
