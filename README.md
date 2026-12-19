@@ -1,7 +1,7 @@
 # Python Practical Assignment
 
 **Name:** Sonam Chauhan  
-**ERP ID / Roll Number:** RU-25-11444  
+**ERP ID:** RU-25-11444  
 **Course:** Python Programming
 
 ## Questions attempted
@@ -20,11 +20,7 @@
 - `Unit_2/` - Recursive functions and scientific calculator
 - `Unit_3/` - Banking application and employee payroll
 - `Unit_4/` - Log analysis and NumPy matrix analysis
-- `Unit_5/` - Sales data cleaning, student performance charts, and an additional business analytics dashboard
-
-## Additional Unit 5 practical
-
-`Unit_5/Q5_3_Business_Analytics_Dashboard.py` and its generated `business_data.csv` and `dashboard.png` are included as an extra completed practical. The assignment requires exactly two selected questions per unit for the 10-mark submission; Q5.3 is included as additional work and is not counted among the two selected questions above.
+- `Unit_5/` - Sales data cleaning, student performance charts
 
 ## How to run
 
