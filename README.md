@@ -25,9 +25,9 @@
 | :----------------------- | :---------------------------------------- |
 | **Name**                 | Sonam Chauhan                             |
 | **ERP ID / Roll Number** | RU-25-11444                               |
-| **Course**               | B.Tech – Computer Science and Engineering |
+| **Course**               | B.Tech – Computer Science and Engineering AIML |
 | **Subject**              | Python Programming                        |
-| **Academic Year**        | 2026                                      |
+| **Academic Year**        | 2026 - 2027                                      |
 
 ---
 
