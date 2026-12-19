@@ -29,7 +29,7 @@
 | **Name**                    | Sonam Chauhan                                       |
 | **ERP ID / Roll Number**    | RU-25-11444                                         |
 | **Course**                  | B.Tech – Computer Science and Engineering           |
-| **Branch**                  | Artificial Intelligence and Machine Learning with google|
+| **Branch**                  | Artificial Intelligence and Machine Learning (AIML) |
 | **Subject**                 | Python Programming                                  |
 | **Academic Year**           | 2026–2027                                           |
 
